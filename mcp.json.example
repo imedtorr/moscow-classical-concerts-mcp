@@ -1,0 +1,18 @@
+{
+  "mcpServers": {
+    "moscow-classical-concerts": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "tsx",
+        "~/projects/moscow-classical-concerts-mcp/src/server.ts"
+      ],
+      "env": {
+        "LOG_LEVEL": "info",
+        "TAVILY_API_KEY": "tvly-your-key-here",
+        "CONCERTS_DATA_PATH": "src/data/concerts.json",
+        "VENUES_DATA_PATH": "src/data/venues.json"
+      }
+    }
+  }
+}
